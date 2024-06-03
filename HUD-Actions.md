@@ -1,5 +1,5 @@
 This will list all actions related to the Minecraft HUD, such as the Scoreboard and Bossbar!
-All hud actions are within the `tap:` namespace!
+Currently, all HUD actions are within the `tap:` namespace!
 
 ## `bossbar`
 * name
