@@ -10,7 +10,10 @@ Below, you will be able to find various actions. This wiki is intended for **Hou
 * Create a new "Display Title" action, set all durations to 0.
 * Edit the title text and in chat, you can add a new TapAction using `/createaction`.
 
-Example usage: `/createaction tap:bossbar name=%player.name%'s Health | max_health=%player.maxhealth% | health=%player.health%`
+Example command usage: 
+```
+/createaction tap:bossbar name=%player.name%'s Health | max_health=%player.maxhealth% | health=%player.health%
+```
 This will then create the custom action payload with your specified parameters.
 
 ## Action Categories
